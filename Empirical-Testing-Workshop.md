@@ -38,7 +38,7 @@ Program triangle
 Dim a, b, c As Integer
 Dim c1, c2, c3, Is Triangle as Boolean
 
-‘Step 1: Get Input
+Step 1: Get Input
 Do    
 	Output (“Enter 3 integers which are sides of a triangle”)    
 	Input (a, b, c)    
@@ -65,7 +65,7 @@ If (a < b + c) AND (b < a + c) AND (c < a + b)
 	Else Is Triangle = False
 End If
 
-‘Step 3: Determine Triangle Type
+Step 3: Determine Triangle Type
 If Is Triangle    
 	Then If (a = b) AND (b = c)
 		Then Output (“Equilateral”)
@@ -79,3 +79,27 @@ End If
 End triangle
 ```
 
+After writing your code, it is time to test whether it behaves correctly. To do this, you should write certain combinations of inputs and expected outputs. This must be done without using your code; you must produce a table like the one presented below.  To do it, you must use the requirements of the problem, your assumptions as well as your experience and knowledge. 
+`<table class="default">
+
+  <tr>
+
+    <td>Celda 1</td>
+
+    <td>Celda 2</td>
+
+    <td>Celda 3</td>
+
+  </tr>
+
+  <tr>
+
+    <td>Celda 4</td>
+
+    <td>Celda 5</td>
+
+    <td>Celda 6</td>
+
+  </tr>
+
+</table>`
