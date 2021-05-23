@@ -82,13 +82,13 @@ End triangle
 After writing your code, it is time to test whether it behaves correctly. To do this, you should write certain combinations of inputs and expected outputs. This must be done without using your code; you must produce a table like the one presented below.  To do it, you must use the requirements of the problem, your assumptions as well as your experience and knowledge. 
 
 ```
-                                                   ╔══════╦════════════════════════╦═════════════════╗
-                                                   ║ Test ║ Input Values (a, b, c) ║ Expected Output ║
-                                                   ╠══════╬════════════════════════╬═════════════════╣
-                                                   ║   1  ║        3, 3, 3         ║   Equilateral   ║
-                                                   ╠══════╬════════════════════════╬═════════════════╣
-                                                   ║   1  ║        3, 3, 3         ║   Equilateral   ║
-                                                   ╚══════╩════════════════════════╩═════════════════╝
+╔══════╦════════════════════════╦═════════════════╗
+║ Test ║ Input Values (a, b, c) ║ Expected Output ║
+╠══════╬════════════════════════╬═════════════════╣
+║   1  ║        3, 3, 3         ║   Equilateral   ║
+╠══════╬════════════════════════╬═════════════════╣
+║   1  ║        3, 3, 3         ║   Equilateral   ║
+╚══════╩════════════════════════╩═════════════════╝
 ```
 Assumptions are critical to test planning, since the set of test cases needed to test the behavior of the program will vary based on the assumptions you made. Assumptions need to be documented. The most dangerous assumptions are those which are not documented but which are simply assumed to be true.
 ```
@@ -110,17 +110,17 @@ If any of yours tests fails, create a new java class, copy your code, and modify
 ## Rubric
 
 ```
-                                        ╔════════════════════════════════════════════════════════════════════╦═══════╗
-                                        ║ Description                                                        ║ Value ║
-                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
-                                        ║ Project code (in a repository)                                     ║   50  ║
-                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
-                                        ║ Test cases and assumptions                                         ║   50  ║
-                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
-                                        ║ Penalty per hour or fraction of delay                              ║  -30  ║
-                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
-                                        ║ Penalty for not uploading required deliverables as specified       ║  -30  ║
-                                        ╚════════════════════════════════════════════════════════════════════╩═══════╝
+╔════════════════════════════════════════════════════════════════════╦═══════╗
+║ Description                                                        ║ Value ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Project code (in a repository)                                     ║   50  ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Test cases and assumptions                                         ║   50  ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Penalty per hour or fraction of delay                              ║  -30  ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Penalty for not uploading required deliverables as specified       ║  -30  ║
+╚════════════════════════════════════════════════════════════════════╩═══════╝
 ```
 ## References
 * [01](https://www.amazon.es/Software-Testing-Craftsmans-Approach-Fourth/dp/1466560681) Software Testing: A Craftsman’s Approach, Fourth Edition
