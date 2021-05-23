@@ -80,7 +80,7 @@ End triangle
 ```
 
 After writing your code, it is time to test whether it behaves correctly. To do this, you should write certain combinations of inputs and expected outputs. This must be done without using your code; you must produce a table like the one presented below.  To do it, you must use the requirements of the problem, your assumptions as well as your experience and knowledge. 
-`<table class="default">
+<table class="default">
 
   <tr>
 
@@ -102,4 +102,4 @@ After writing your code, it is time to test whether it behaves correctly. To do 
 
   </tr>
 
-</table>`
+</table>
