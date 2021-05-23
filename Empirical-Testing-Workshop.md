@@ -1,7 +1,7 @@
 ##  Objectives
 * Test the program freely using intuitive test cases.
 ## Requirements
-* Eclipse IDE for Java Developers >= 2019-09 R (4.13.0)
+* Eclipse IDE for Java Developers >= 2021‑03  [Download from Eclipse](https://www.eclipse.org/downloads/) || [Get executable](https://espolec-my.sharepoint.com/:u:/g/personal/leortiz_espol_edu_ec/ETUYAEgzioFGr6ebipDq9t4Be3rfRbQMDC9GLVLhfJZfcQ?e=ezBHmR)
 * Git
 ## Introduction
 
@@ -80,26 +80,49 @@ End triangle
 ```
 
 After writing your code, it is time to test whether it behaves correctly. To do this, you should write certain combinations of inputs and expected outputs. This must be done without using your code; you must produce a table like the one presented below.  To do it, you must use the requirements of the problem, your assumptions as well as your experience and knowledge. 
-<table class="default">
 
-  <tr>
+```
+                                                   ╔══════╦════════════════════════╦═════════════════╗
+                                                   ║ Test ║ Input Values (a, b, c) ║ Expected Output ║
+                                                   ╠══════╬════════════════════════╬═════════════════╣
+                                                   ║   1  ║        3, 3, 3         ║   Equilateral   ║
+                                                   ╠══════╬════════════════════════╬═════════════════╣
+                                                   ║   1  ║        3, 3, 3         ║   Equilateral   ║
+                                                   ╚══════╩════════════════════════╩═════════════════╝
+```
+Assumptions are critical to test planning, since the set of test cases needed to test the behavior of the program will vary based on the assumptions you made. Assumptions need to be documented. The most dangerous assumptions are those which are not documented but which are simply assumed to be true.
+```
+For example: 
+	Assumption:
+	Non numerical values are invalid, i.e. “A” or “?”
+```
+For this lab, you must:
+1. Complete the table with tests and assumptions you consider necessary. 
+1. Implement the tests into your code. For example: Suppose you created a method called “triangleType” that receives 3 integers and returns a string with the type of the triangle. To test if the output is correct based on your test cases, do the following: 
+```
+System.out.println(“Test 1: ”+ “Equilateral”.equals(triangleType(3,3,3)));
+System.out.println(“Test 2: ”+ “Invalid Input”.equals(triangleType(4,5,’?’)));
+```
+If any of yours tests fails, create a new java class, copy your code, and modify it so that it behaves according to your test cases.
+## Deliverables
+1. Document your test cases and assumptions.
+2. URL of the repository where you performed the lab.
+## Rubric
 
-    <td>Celda 1</td>
-
-    <td>Celda 2</td>
-
-    <td>Celda 3</td>
-
-  </tr>
-
-  <tr>
-
-    <td>Celda 4</td>
-
-    <td>Celda 5</td>
-
-    <td>Celda 6</td>
-
-  </tr>
-
-</table>
+```
+                                        ╔════════════════════════════════════════════════════════════════════╦═══════╗
+                                        ║ Description                                                        ║ Value ║
+                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
+                                        ║ Project code (in a repository)                                     ║   50  ║
+                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
+                                        ║ Test cases and assumptions                                         ║   50  ║
+                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
+                                        ║ Penalty per hour or fraction of delay                              ║  -30  ║
+                                        ╠════════════════════════════════════════════════════════════════════╬═══════╣
+                                        ║ Penalty for not uploading required deliverables as specified       ║  -30  ║
+                                        ╚════════════════════════════════════════════════════════════════════╩═══════╝
+```
+## References
+* [01](https://www.amazon.es/Software-Testing-Craftsmans-Approach-Fourth/dp/1466560681) Software Testing: A Craftsman’s Approach, Fourth Edition
+* [02](https://en.wikipedia.org/wiki/Triangle) Tringle Definition
+* [03](https://popcenter.asu.edu/content/problem-analysis-triangle-0) The Problem Analysis Triangle
