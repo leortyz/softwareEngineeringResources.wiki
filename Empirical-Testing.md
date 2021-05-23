@@ -87,7 +87,7 @@ After writing your code, it is time to test whether it behaves correctly. To do 
 ╠══════╬════════════════════════╬═════════════════╣
 ║   1  ║        3, 3, 3         ║   Equilateral   ║
 ╠══════╬════════════════════════╬═════════════════╣
-║   1  ║        3, 3, 3         ║   Equilateral   ║
+║   2  ║        4, 5, “?”       ║  Invalid Input  ║
 ╚══════╩════════════════════════╩═════════════════╝
 ```
 Assumptions are critical to test planning, since the set of test cases needed to test the behavior of the program will vary based on the assumptions you made. Assumptions need to be documented. The most dangerous assumptions are those which are not documented but which are simply assumed to be true.
