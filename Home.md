@@ -15,5 +15,5 @@ Use them appropriately.
 
 ## Authors
 
-* **Pablo Escobar** - *Initial work* - [user](https://github.com/JoseAndresEscobar19)
+* **Pablo Escobar** - *Initial work* - [JoseAndresEscobar19](https://github.com/JoseAndresEscobar19)
 * **Eduardo Ortiz** - *Continuous work* - [leortyz](https://github.com/leortyz)
