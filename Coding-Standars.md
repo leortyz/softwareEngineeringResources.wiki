@@ -29,7 +29,7 @@ There are several ways to use this tool, including the command line and build au
 ### Part 1: Install Maven for Eclipse. 
 Most Eclipse download include the maven tooling already. If it is missing in your installation, follow these steps, otherwise jump to part two:
 1. Open the plugin installation window by selecting the “help >> Install new software”. <br />
-![Install new software](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture1.png)
+![Install new software](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture1.PNG)
 2. Click on add and type Maven for the name and [http://download.eclipse.org/releases/neon](http://download.eclipse.org/releases/neon) for the location.<br />
 ![Maven neon](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture2.PNG)
 3. Click “Add” again and wait until the process finishes. <br />
