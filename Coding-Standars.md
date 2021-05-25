@@ -171,13 +171,48 @@ Checkstyle integrates well with Maven, but first we need to add the necessary pl
     </plugins>
 </reporting>
 ```
-The configLocation tag is used to specify what file to use in the checking process. If omitted, the selected file in the Checkstyle configuration window will be used.
-3. Save the file, right Click on it, then “Run as >> Maven build…”
-4. Type “site" for the Goals and Click Run.
-5. Wait for the process to finish. 
-6. Go to your project directory, open “target >> site”
-7. Several html files are show. Open “index.html".
-8. Click on “Project Reports  Checkstyle” to see a detailed Checkstyle report of your project.
+The configLocation tag is used to specify what file to use in the checking process. If omitted, the selected file in the Checkstyle configuration window will be used.<br />
+1. Save the file, right Click on it, then “Run as >> Maven build…”<br />
+1. Type “site" for the Goals and Click Run.<br />
+1. Wait for the process to finish. <br />
+1. Go to your project directory, open “target >> site”<br />
+1. Several html files are show. Open “index.html".<br />
+1. Click on “Project Reports >> Checkstyle” to see a detailed Checkstyle report of your project.<br />
+
+## What you must do for this workshop:
+1. Add the following modules and properties to your XML configuration file:
+* Javadoc Method.
+* Method Name, configure a property to match names that begin with a lower-case letter, followed by letters, digits, and underscores.
+* Whitespace After, configure a property to check for whitespace only after COMMA and SEMI tokens. <br />
+TIP: Refer to the Checkstyle website [4]
+2. Generate a report, make a copy and save it somewhere on your disk.
+3. Correct any errors/warnings in the code that have been generated in the report.
+4. Generate a new report. It should not have any errors/warnings.
+## Deliverables
+1. Lab report with screenshots of the process.
+2. Two Checkstyle reports.
+3. Include in the report the url of the repository where you performed the lab.
+## Rubric
+```
+╔════════════════════════════════════════════════════════════════════╦═══════╗
+║ Description                                                        ║ Value ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Project code (in a repository)                                     ║   50  ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Lab report                                                         ║   50  ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Penalty per hour or fraction of delay                              ║  -30  ║
+╠════════════════════════════════════════════════════════════════════╬═══════╣
+║ Penalty for not uploading required deliverables as specified       ║  -30  ║
+╚════════════════════════════════════════════════════════════════════╩═══════╝
+```
+## References
+[1](https://www.amazon.es/Java-Power-Tools-Ferguson-Smart/dp/0596527934) Java Power Tools
+[2](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) Java Code Conventions
+[3](https://google.github.io/styleguide/javaguide.html) Google Java Style Guide
+[4](https://checkstyle.sourceforge.io/checks.html) Standard Checks
+
+
 
 
 
