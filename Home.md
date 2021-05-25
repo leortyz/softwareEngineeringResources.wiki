@@ -20,4 +20,4 @@ Use them appropriately.
 
 ## Teachers 
 * **Mónica Katiuska Villavicencio Cabezas** [mvillavi@espol.edu.ec](https://www.fiec.espol.edu.ec/es/cv/villavicencio-monica)
-* **Carlos Mera** [cjmera@espol.edu.ec](https://www.fiec.espol.edu.ec/es/cv/mera-g%C3%B3mez-carlos-joseph)
+* **Carlos Joseph Mera Gómez** [cjmera@espol.edu.ec](https://www.fiec.espol.edu.ec/es/cv/mera-g%C3%B3mez-carlos-joseph)
