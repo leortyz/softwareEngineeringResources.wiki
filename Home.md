@@ -17,3 +17,7 @@ Use them appropriately.
 
 * **José Escobar** - *Initial work* - [JoseAndresEscobar19](https://github.com/JoseAndresEscobar19)
 * **Eduardo Ortiz-Holguin** - *Continuous work* - [leortyz](https://github.com/leortyz)
+
+## Teachers 
+* **Mónica Katiuska Villavicencio Cabezas** [mvillavi@espol.edu.ec](https://www.fiec.espol.edu.ec/es/cv/villavicencio-monica)
+* **Carlos Mera** [cjmera@espol.edu.ec](https://www.fiec.espol.edu.ec/es/cv/mera-g%C3%B3mez-carlos-joseph)
