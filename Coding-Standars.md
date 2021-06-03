@@ -45,7 +45,7 @@ Most Eclipse download include the maven tooling already. If it is missing in you
 ![Extension](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture5.PNG)
 5. Click “Next” and step through the following installation screens.
 ### Part 3: Download and configure the project
-1. Clone the repository 
+1. Fork the repository 
 [CodingStandards](https://github.com/leortyz/CodingStandards) and open the project in eclipse.<br />
 2. By default, Checkstyle will not be activated for the project. Open the project properties window by clicking in “Project > Properties”. 
 3. Select “Checkstyle” on the side bar.<br />
@@ -130,10 +130,8 @@ Let’s add a rule to check for a fixed header. Copy and paste the following und
 </module>
 ```
 If the header needs to be changed in certain cases or a more sophisticated header is needed, please check Chapter 21 Section 5 of the book [1] for more details. 
-The final file should look like this:
-```
-code img
-```
+The final file should look like this: <br />
+![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture6.png)
 ### Part 7: Suppressing Checkstyle Tests
 There will be times when you come across a genuine reason for violating a coding standard for a section of code. The easiest way to deal with cases like this is to use the “SuppressionCommentFilter” module. 
 1. Go to “Window  Preferences” and double-click your configuration file.
@@ -207,10 +205,10 @@ TIP: Refer to the Checkstyle website [4]
 ╚════════════════════════════════════════════════════════════════════╩═══════╝
 ```
 ## References
-[1](https://www.amazon.es/Java-Power-Tools-Ferguson-Smart/dp/0596527934) Java Power Tools
-[2](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) Java Code Conventions
-[3](https://google.github.io/styleguide/javaguide.html) Google Java Style Guide
-[4](https://checkstyle.sourceforge.io/checks.html) Standard Checks
+[1](https://www.amazon.es/Java-Power-Tools-Ferguson-Smart/dp/0596527934) Java Power Tools <br />
+[2](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) Java Code Conventions <br />
+[3](https://google.github.io/styleguide/javaguide.html) Google Java Style Guide <br />
+[4](https://checkstyle.sourceforge.io/checks.html) Standard Checks <br />
 
 
 
