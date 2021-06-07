@@ -44,6 +44,7 @@ Most Eclipse download include the maven tooling already. If it is missing in you
 4. Check “Checkstyle” and “Extension for eclipse-cs plugin with additional Checks”<br />
 ![Extension](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture5.PNG)
 5. Click “Next” and step through the following installation screens.
+
 ### Part 3: Download and configure the project
 1. Fork the repository 
 [CodingStandards](https://github.com/leortyz/CodingStandards) and open the project in eclipse.<br />
@@ -54,10 +55,11 @@ Sun Checks [2] and Google Checks [3] are styles configurations for Checkstyle. F
 5. Look at the options to exclude from checking. For more information, check chapter 21 section 2 of the book. [1] <br />
 6. Click “Apply and Close” and “Yes”. <br />
 7. Checkstyle runs as a background task and audits the source code in the project. This may take some time, depending on the size of the project.<br />
+
 ### Part 4: Configure Checkstyle
 The first thing to note is that the files in the project will be marked with errors. Those errors are the result of Checkstyle doing its work by using the Sun Coding Standards. Take some time to look at all the warnings.<br />
 Checkstyle gives the option to create your own custom set of coding standards that is specifically design for your project. To do so, follow these steps:
-1. Go to “Window  Preferences “and click “Checkstyle” on the side menu. 
+1. Go to “Window >> Preferences “and click “Checkstyle” on the side menu. 
 2. Check “Include rule names in violation messages” in General Settings
 3. Click “New” to start creating a configuration file.
 4. Select “Internal Configuration” under Type. For more information about the different types, refer to Chapter 21 Section 3 of the book [1].
@@ -131,23 +133,28 @@ Let’s add a rule to check for a fixed header. Copy and paste the following und
 ```
 <br />
 If the header needs to be changed in certain cases or a more sophisticated header is needed, please check Chapter 21 Section 5 of the book [1] for more details. 
-The final file should look like this: <br />
-![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture6.png)
+The final file should look like this: 
+
+![Install new software](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture6.png) <br />
+
 ### Part 7: Suppressing Checkstyle Tests
 There will be times when you come across a genuine reason for violating a coding standard for a section of code. The easiest way to deal with cases like this is to use the “SuppressionCommentFilter” module. 
-1. Go to “Window  Preferences” and double-click your configuration file.
+1. Go to “Window >> Preferences” and double-click your configuration file.
 2. Search for “Suppression Comment Filter”, select it and click “Add… ->”
 3. Leave the default options, add the module and apply your changes
-4. Go to the Calculator file and write "CHECKSTYLE: OFF" and "CHECKSTYLE: ON" around main method.<br />
-![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture7.png)
-<br />
+4. Go to the Calculator file and write "CHECKSTYLE: OFF" and "CHECKSTYLE: ON" around main method. <br />
+![code2](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture7.png) <br />
+
 If you remember, in Part 4, Step 11, we added a rule to verify indentation in all the files. The rule in that part of the code will be ignored in the report and no warning is shown. The other way to suppress rules is by using an XML file, but it is out of the scope of this lab. For detailed information and examples, refer to Section 6, Chapter 21 of the book [1]
+
 ### Part 8: Checkstyle with Maven
 Checkstyle integrates well with Maven, but first we need to add the necessary plugins.
 1. Go to the project tree and open “pom.xml"
-![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture8.png)
+
+![code3](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture8.png) <br />
+
 2. Set up the basic configuration of your pom.xml. Add the following lines under project tag:
-<br />
+
 ```
 <build>
     <plugins>
@@ -176,23 +183,27 @@ Checkstyle integrates well with Maven, but first we need to add the necessary pl
 ```
 <br />
 The configLocation tag is used to specify what file to use in the checking process. If omitted, the selected file in the Checkstyle configuration window will be used.<br />
-1. Save the file, right Click on it, then “Run as >> Maven build…”<br />
-1. Type “site" for the Goals and Click Run.<br />
-![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture9.png)
-1. Wait for the process to finish. <br />
-![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture10.png)
-1. Go to your project directory, open “target >> site”<br />
-1. Several html files are show. Open “index.html".<br />
-![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture11.png)
-1. Click on “Project Reports >> Checkstyle” to see a detailed Checkstyle report of your project.<br />
-![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture12.png)
+3. Save the file, right Click on it, then “Run as >> Maven build…” 
+4. Type “site" for the Goals and Click Run.
+
+![code4](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture9.png) <br />
+5. Wait for the process to finish.
+
+![code5](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture10.png) <br />
+6. Go to your project directory, open “target >> site”<br />
+7. Several html files are show. Open “index.html".<br />
+
+![code6](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture11.png) <br />
+8. Click on “Project Reports >> Checkstyle” to see a detailed Checkstyle report of your project. <br />
+
+![code7](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture12.png)
 ## What you must do for this workshop:
 1. Add the following modules and properties to your XML configuration file:
 * Javadoc Method.
 * Method Name, configure a property to match names that begin with a lower-case letter, followed by letters, digits, and underscores.
 * Whitespace After, configure a property to check for whitespace only after COMMA and SEMI tokens. <br />
 TIP: Refer to the Checkstyle website [4]
-2. Generate a report, make a copy and save it somewhere on your disk.
+2. Generate a report, make a copy, and save it somewhere on your disk.
 3. Correct any errors/warnings in the code that have been generated in the report.
 4. Generate a new report. It should not have any errors/warnings.
 ## Deliverables
@@ -218,15 +229,4 @@ TIP: Refer to the Checkstyle website [4]
 [2](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) Java Code Conventions <br />
 [3](https://google.github.io/styleguide/javaguide.html) Google Java Style Guide <br />
 [4](https://checkstyle.sourceforge.io/checks.html) Standard Checks <br />
-
-
-
-
-
-
-
-
-
-
-
 
