@@ -225,8 +225,8 @@ TIP: Refer to the Checkstyle website [4]
 ╚════════════════════════════════════════════════════════════════════╩═══════╝
 ```
 ## References
-[1](https://www.amazon.es/Java-Power-Tools-Ferguson-Smart/dp/0596527934) Java Power Tools <br />
-[2](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) Java Code Conventions <br />
-[3](https://google.github.io/styleguide/javaguide.html) Google Java Style Guide <br />
-[4](https://checkstyle.sourceforge.io/checks.html) Standard Checks <br />
+* [01](https://www.amazon.es/Java-Power-Tools-Ferguson-Smart/dp/0596527934) Java Power Tools <br />
+* [02](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) Java Code Conventions <br />
+* [03](https://google.github.io/styleguide/javaguide.html) Google Java Style Guide <br />
+* [04](https://checkstyle.sourceforge.io/checks.html) Standard Checks <br />
 
