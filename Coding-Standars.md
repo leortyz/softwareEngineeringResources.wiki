@@ -123,12 +123,13 @@ For a guideline about which rules to keep and which ones to discard, refer to se
 
 ### Part 6: Check for headers.
 Many companies and projects use a standard file header convention. There are 2 ways to check for headers using Checkstyle: fixed headers or modifiable headers. 
-Let’s add a rule to check for a fixed header. Copy and paste the following under “Checker” and above “TreeWalker”:
+Let’s add a rule to check for a fixed header. Copy and paste the following under “Checker” and above “TreeWalker”:<br />
 ```
 <module name="Header">
 <property name="header" value="// Copyright (C) 2020\n// All rights reserved"/>
 </module>
 ```
+<br />
 If the header needs to be changed in certain cases or a more sophisticated header is needed, please check Chapter 21 Section 5 of the book [1] for more details. 
 The final file should look like this: <br />
 ![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture6.png)
@@ -137,12 +138,16 @@ There will be times when you come across a genuine reason for violating a coding
 1. Go to “Window  Preferences” and double-click your configuration file.
 2. Search for “Suppression Comment Filter”, select it and click “Add… ->”
 3. Leave the default options, add the module and apply your changes
-4. Go to the Calculator file and write "CHECKSTYLE: OFF" and "CHECKSTYLE: ON" around main method.
+4. Go to the Calculator file and write "CHECKSTYLE: OFF" and "CHECKSTYLE: ON" around main method.<br />
+![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture7.png)
+<br />
 If you remember, in Part 4, Step 11, we added a rule to verify indentation in all the files. The rule in that part of the code will be ignored in the report and no warning is shown. The other way to suppress rules is by using an XML file, but it is out of the scope of this lab. For detailed information and examples, refer to Section 6, Chapter 21 of the book [1]
 ### Part 8: Checkstyle with Maven
 Checkstyle integrates well with Maven, but first we need to add the necessary plugins.
 1. Go to the project tree and open “pom.xml"
+![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture8.png)
 2. Set up the basic configuration of your pom.xml. Add the following lines under project tag:
+<br />
 ```
 <build>
     <plugins>
@@ -169,14 +174,18 @@ Checkstyle integrates well with Maven, but first we need to add the necessary pl
     </plugins>
 </reporting>
 ```
+<br />
 The configLocation tag is used to specify what file to use in the checking process. If omitted, the selected file in the Checkstyle configuration window will be used.<br />
 1. Save the file, right Click on it, then “Run as >> Maven build…”<br />
 1. Type “site" for the Goals and Click Run.<br />
+![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture9.png)
 1. Wait for the process to finish. <br />
+![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture10.png)
 1. Go to your project directory, open “target >> site”<br />
 1. Several html files are show. Open “index.html".<br />
+![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture11.png)
 1. Click on “Project Reports >> Checkstyle” to see a detailed Checkstyle report of your project.<br />
-
+![code](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture12.png)
 ## What you must do for this workshop:
 1. Add the following modules and properties to your XML configuration file:
 * Javadoc Method.
