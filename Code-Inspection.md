@@ -13,19 +13,18 @@ For this lab, we will use Eclipse and Maven together with PMD to inspect the sou
  
 ## Activity
 ### Part 1: Install Maven for Eclipse. 
-Most Eclipse downloads include the maven tooling already. If this is missing in your installation, follow these steps, else jump to part two:
-1.	Open the plugin installation window by selecting “Help >> Install new software”.
-2.	Click on Add and type “Maven” for the name and
-[http://download.eclipse.org/releases/neon](http://download.eclipse.org/releases/neon) for the location.
- 
-3.	Click “Add” again and wait until the process finishes. 
-4.	Search Maven and check “Maven Integration for Eclipse” under “General Purpose Tools” 
- 
-5.	Click “Next” and step through the following installation screens.
- 
+Most Eclipse download include the maven tooling already. If it is missing in your installation, follow these steps, otherwise jump to part two:
+1. Open the plugin installation window by selecting the “help >> Install new software”. <br />
+![Install new software](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture1.PNG)
+2. Click on add and type Maven for the name and [http://download.eclipse.org/releases/neon](http://download.eclipse.org/releases/neon) for the location.<br />
+![Maven neon](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture2.PNG)
+3. Click “Add” again and wait until the process finishes. <br />
+4. Check “Maven Integration for Eclipse” under “General Purpose Tools”. <br />
+![m2e](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture3.PNG)
+
 ### Part 2: Install the Eclipse PDM plug-in
-1.	Open the plugin installation window by selecting the “Help  Install new software”.
-2.	Click on Add and Enter “PMD” into the Name field and https://dl.bintray.com/pmd/pmd-eclipse-plugin/updates/ into the URL field.
+1.	Open the plugin installation window by selecting the “Help >> Install new software”.
+2.	Click on Add and Enter “PMD” into the Name field and [https://dl.bintray.com/pmd/pmd-eclipse-plugin/updates/](https://dl.bintray.com/pmd/pmd-eclipse-plugin/updates/) into the URL field.
 3.	Click “Add” again and wait until the process finishes. 
 4.	Check “PMD for Eclipse”.
  
@@ -65,7 +64,7 @@ We can right-click on a violation and select "Show details..." for more informat
 For more information about configurations, refer to section 2 and 3 from chapter 22 of the book [2] and PMD website [1].<br />
 ### Part 5: Creating PMD rulesets
 A PMD ruleset is simply an XML file that lists a set of rules that fit the project. You can include entire rulesets, or selectively choose specific rules from within other rulesets. You can also provide extra parameters to certain rules to customize their behavior. To do so, follow these steps:<br />
-1.	Right click on the project, then “New  Other  XML  XML File”.
+1.	Right click on the project, then “New >> Other >> XML >> XML File”.
 2.	Select the project, enter a file name as “<your name>_ ruleset “
 3.	Click “Source” in the bottom tab to change the view and edit the file directly.
  
