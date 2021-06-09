@@ -1,3 +1,7 @@
+[Download spec file](https://github.com/leortyz/softwareEngineeringResources/blob/main/Code%20Inspection/CodeInspection.pdf)
+
+***
+
 ## Objectives
 * Use PMD as a code quality metric tool for preemptive defect detection.
 * Obtain an html report with the different detected issues in the code using Maven.
