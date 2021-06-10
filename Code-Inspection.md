@@ -34,6 +34,10 @@ Most Eclipse download include the maven tooling already. If it is missing in you
 > * Temporarily, at command line: SET PATH=C:\pmd-bin-6.35.0\bin;%PATH%
 4. Execute at command line: pmd.bat -d c:\src -R rulesets/java/quickstart.xml -f text
 
+or download it from the eclipse marketplace <br />
+
+![_](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture34.png)
+
 
 ### Part 3: Download and configure the project.
 1.	Fork the following repository: 
