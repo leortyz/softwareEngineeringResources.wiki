@@ -27,14 +27,13 @@ Most Eclipse download include the maven tooling already. If it is missing in you
 ![m2e](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture3.PNG)
 
 ### Part 2: Install the Eclipse PDM plug-in
-1.	Open the plugin installation window by selecting the “Help >> Install new software”.
-2.	Click on Add and Enter “PMD” into the Name field and [https://dl.bintray.com/pmd/pmd-eclipse-plugin/updates/](https://dl.bintray.com/pmd/pmd-eclipse-plugin/updates/) into the URL field.
-3.	Click “Add” again and wait until the process finishes. 
-4.	Check “PMD for Eclipse”.
+1. Download [pmd-bin-6.35.0.zip](https://github.com/pmd/pmd/releases/download/pmd_releases%2F6.35.0/pmd-bin-6.35.0.zip)
+2. Extract the zip-archive, e.g. to C:\pmd-bin-6.35.0
+3. Add folder C:\pmd-bin-6.35.0\bin to PATH, either
+> * Permanently: Using System Properties dialog > Environment variables > Append to PATH variable
+> * Temporarily, at command line: SET PATH=C:\pmd-bin-6.35.0\bin;%PATH%
+4. Execute at command line: pmd.bat -d c:\src -R rulesets/java/quickstart.xml -f text
 
-![_](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture13.png)
-
-5.	Click “Next” and step through the following installation screens.
 
 ### Part 3: Download and configure the project.
 1.	Fork the following repository: 
