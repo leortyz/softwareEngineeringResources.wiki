@@ -36,7 +36,7 @@ Most Eclipse download include the maven tooling already. If it is missing in you
 
 or download it from the eclipse marketplace <br />
 
-![_](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture34.png)
+![_](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture34.PNG)
 
 
 ### Part 3: Download and configure the project.
