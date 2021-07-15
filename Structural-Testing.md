@@ -29,7 +29,7 @@ Program BestInterest in figure below computes balance on an account.
 ```
 ╔═════════════╦════════════════════════════════╗
 ║ Test caseID ║ Input values ║ Expected result ║
-╚═════════════╩═════════════╩══════════════════╝
+╚═════════════╩══════════════╩═════════════════╝
 ```
 
 ![Install new software](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture36.png)
