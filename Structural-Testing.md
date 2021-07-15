@@ -27,7 +27,7 @@ Program BestInterest in figure below computes balance on an account.
 5.	Specify the test cases which ensure the 100% Statement Coverage of the BestInterest program. Explain what is meant by the Statement Coverage. Explain in detail what principles you have used to generate your test cases. Use a simple form of test case specification, i.e., a table with the following headings: 
 
 ```
-╔═════════════╦════════════════════════════════╗
+╔═════════════╦══════════════╦═════════════════╗
 ║ Test caseID ║ Input values ║ Expected result ║
 ╚═════════════╩══════════════╩═════════════════╝
 ```
