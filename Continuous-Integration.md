@@ -6,7 +6,7 @@
 * Gradle tool for eclipse
 * [Git](https://git-scm.com/downloads)
 * Jenkins >= 2.222.1 [Download](https://jenkins.io/download/)
-• Ngrok [Download](https://ngrok.com/download)
+* Ngrok [Download](https://ngrok.com/download)
 ## Introduction
 Continuous integration is a software development practice where a new code is joined to an existing code that is hosted in a repository.  The union of codes comes with automatic execution of tests to ensure its correct operation[1]. <br />
 The goal of continuous integration is to quickly detect and locate bugs, so reduce the time to fix and improve the software, and that updates are available as soon as possible.<br />
