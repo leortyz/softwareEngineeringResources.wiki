@@ -25,6 +25,8 @@ For this workshop, Jenkins will run locally on your computer, by uploading the c
 1. 	Go to the following https://dashboard.ngrok.com/signup
 2.	Create an account. Github is recommended
 3.	Download the file
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture39.png)
 4.	Unzip the file
 ```
 //Replace <your authtoken> with the token given in the page
