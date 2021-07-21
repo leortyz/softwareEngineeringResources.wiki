@@ -26,7 +26,7 @@ For this workshop, Jenkins will run locally on your computer, by uploading the c
 2.	Create an account. Github is recommended
 3.	Download the file
 
-![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture39.png)
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture199.png)
 4.	Unzip the file
 ```
 //Replace <your authtoken> with the token given in the page
@@ -35,6 +35,9 @@ For this workshop, Jenkins will run locally on your computer, by uploading the c
 5. 	Open the program and enter the following command <br />
 Note: The authtoken is in the 2nd item of the ngrok page.
 6.	To test the operation, write the following command.
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture40.png)
+
 ```
 ./ngrok http 8080
 ```
@@ -55,6 +58,8 @@ For example: http://e760c763.ngrok.io/github-webhook/
 6.	Leave the rest of the options as they are and click on Add WebHook
 7.	Check the console again and verify the connection
 
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture41.png)
+
 
 ### Step 3: Prepare Jenkins
 
@@ -66,12 +71,24 @@ For example: http://e760c763.ngrok.io/github-webhook/
 1.	Select the option “New Item” in the left menu
 2.	Enter a name, select “Freestyle Project” and click Ok
 3.	In the tab “General”, mark Github Project and write your repository url.
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture42.png)
+
 4.	In the tab “Source Code Management”, select git and enter the url again.
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture43.png)
+
 5.	In the tab “Build Trigger”, select the option “GitHub hook trigger for GITScm polling”
 6.	In the tab “Build” <br/>
 a.	Select “Invoke Gradle script”<br/>
 b.	Enter data as follow<br/>
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture44.png)
+
 7.	In the tab “Post-build Actions”, enter data as follow.
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture45.png)
+
 8.	Click Save.
 ### Step 5: Check communication between Github and Jenkins
 1.	Clone this repository: [ContinuousIntegration](https://github.com/leortyz/ContinuousIntegration)
@@ -80,10 +97,16 @@ b.	Enter data as follow<br/>
 4.	Push to the repository
 5.	Review Jenkins and check a new build is running (lower left corner). The first build always takes more time, wait to the end and get the results.
 6.	When complete successfully, it will be marked in blue next to the build number. If it is marked in red, there are errors.
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture46.png)
+
 7.	From the side menu, select "Test Results Analyzer” to get charts about the tests performed and save those charts.
 
 ## Development
 After reviewing the code with the development team, a bug was found in one of the methods, although it does not show compilation errors and passes written tests, it is necessary to correct it to avoid further problems in the development process. <br/>
+
+![img](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture47.png)
+
 What you have to do:
 1.	Correct the error in isLess method in the correct relational operator, it should be only <
 2.	Upload changes to repository
