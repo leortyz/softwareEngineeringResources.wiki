@@ -78,10 +78,10 @@ The system requirement is as follows:
 * [CA] GIVEN the user enters a video game name (or part of it) WHEN they select the “search by name” option, but there is no match with the video game list, THEN the following message will be displayed: No search found video game that matches the name entered.
 
 1.	Review the file features/filter_game_name.feature.
-![](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture5.PNG)
+![](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture48.png)
 
 2.	Review the file features/steps/filter_games.py.
-![](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture5.PNG)
+![](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture49.png)
 
 3. 	Run the acceptance test and analyze the result.
 
@@ -89,7 +89,7 @@ The system requirement is as follows:
 behave
 ```
 
-![](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture5.PNG)
+![](https://github.com/leortyz/softwareEngineeringResources/blob/main/images/Picture50.png)
 
 ### Part 3. Develop acceptance tests.
 For this activity, you must perform acceptance tests for two system requirements described below. The deliverables of this workshop are detailed on the next page.
